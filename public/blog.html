@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эко-блог</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Эко-блог</h1>
+        <button id="theme-toggle-btn">Сменить тему</button>
+    </header>
+
+    <main>
+        <section>
+            <h2>Новый пост</h2>
+            <form id="post-form">
+                <input type="text" id="post-title" placeholder="Заголовок поста" required>
+                <textarea id="post-content" rows="4" placeholder="Текст поста..." required></textarea>
+                <button type="submit">Опубликовать</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Публикации</h2>
+            <div id="posts-list"></div>
+
+            <div class="pagination">
+                <button id="prev-btn">Назад</button>
+                <span id="page-info">Страница 1</span>
+                <button id="next-btn">Вперёд</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
